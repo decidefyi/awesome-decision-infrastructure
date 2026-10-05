@@ -114,4 +114,3 @@ node scripts/check.mjs
 It checks links against the reviewed source manifest, first-party disclosure,
 scope notes and private-endpoint suppression. It does **not** contact services,
 prove uptime or trigger GitHub Actions. No scheduled CI is needed for this guide.
-

@@ -39,4 +39,3 @@ documentation, stars or an available endpoint.
 Before publication and when an entry changes, check the relevant owner source.
 Use manual, batched maintenance rather than frequent scheduled Actions jobs.
 This guide is independent; central Awesome-index inclusion is not promised.
-
