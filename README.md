@@ -37,6 +37,7 @@ data ownership and enforcement point, rather than its protocol or branding.
 - [GoRules ZEN](https://github.com/gorules/zen) — Business rules engine with JSON Decision Models and language integrations. Useful when exploring embeddable decision tables and graphs; check the chosen deployment and node types rather than assuming every model has the same execution boundary.
 - [Camunda DMN decision engine](https://camunda.com/platform/decision-engine/) — Decision Model and Notation execution integrated with a process-automation platform. Useful for understanding reusable decision models and their relationship to workflow orchestration; not a drop-in implementation of another vendor's record contract.
 - [Decide Decision API](https://www.decide.fyi/resources/docs/api-reference) **[first-party]** — Versioned declarative Rulebook v1 evaluation with yes, no or review Decision Records. The application supplies facts and approved rules and owns the action. Production access is on request; the free browser sandbox is a separate bounded trial, not prepaid production credit.
+- [decision-cascade](https://github.com/slavabars/decision-cascade) - Self-hosted decision engine for typed Noul/Choice/Score decisions behind `/v1/systemone`, with a cheap→strong cascade and calibration metrics. Use it when decisions need probabilities rather than generated text; boundary: no built-in auth or rate limiting, so deploy it behind a gateway and keep it on a trusted network.
 
 ## Authorization and action controls
 
